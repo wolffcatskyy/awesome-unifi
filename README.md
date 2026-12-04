@@ -155,6 +155,7 @@ UniFi is a line of networking hardware and software by Ubiquiti Inc., including 
 - [hjdhjd/unifi-protect](https://github.com/hjdhjd/unifi-protect) - Comprehensive UniFi Protect API implementation in TypeScript.
 - [keshavdv/unifi-cam-proxy](https://github.com/keshavdv/unifi-cam-proxy) - Enable non-Ubiquiti cameras to work with UniFi NVR.
 - [petergeneric/unifi-protect-remux](https://github.com/petergeneric/unifi-protect-remux) - Converts Ubiquiti's proprietary .ubv files into standard MP4 files.
+- [seeARMS/keystone](https://github.com/seeARMS/keystone) - Self-hosted AI Key and AI Port for searching UniFi Protect footage and detecting objects on third-party cameras.
 - [uilibs/uiprotect](https://github.com/uilibs/uiprotect) - Python API for UniFi Protect (unofficial).
 
 ## UniFi Access
